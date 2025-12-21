@@ -47,6 +47,10 @@ Patch1:		timidity-clang-buildfixes.patch
 Patch2:		TiMidity-2.15.0-compile.patch
 Patch8:		timidity-2.13.2-tcl-legacy.patch
 Requires:	timidity-instruments = %{patch_pkg_version}
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	pkgconfig(alsa)
 BuildRequires:	autoconf
 BuildRequires:	emacs-bin
