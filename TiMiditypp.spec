@@ -102,6 +102,9 @@ Motif(or Lesstif), Tcl/Tk, emacs etc.
 %autopatch -p1
 
 %build
+# utils/nkflib.c is K&R. The default -std=gnu23 rejects it.
+CFLAGS="${CFLAGS:-%{optflags}} -std=gnu17"
+export CFLAGS
 touch ChangeLog
 libtoolize --force
 aclocal -I autoconf
